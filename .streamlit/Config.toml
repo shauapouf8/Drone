@@ -1,0 +1,8 @@
+[theme]
+primaryColor = "#FF0000"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#1E1E1E"
+textColor = "#FFFFFF"
+font = "monospace"
+[theme.button]
+primaryColor = "#008000"
